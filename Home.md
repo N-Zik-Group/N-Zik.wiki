@@ -2,6 +2,6 @@
 
 **All documentation is available on our AI-powered wiki:**
 
-🔗 **https://deepwiki.com/NEVARLeVrai/N-Zik**
+🔗 **https://deepwiki.com/N-Zik-Group/N-Zik**
 
 The DeepWiki AI automatically analyzes the repository and generates comprehensive documentation. You can ask questions directly there!
